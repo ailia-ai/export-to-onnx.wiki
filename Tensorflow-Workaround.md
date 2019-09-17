@@ -33,3 +33,31 @@ with graph1.as_default():
 ```
 
 [tf-onnx introducing many transpose operations #15](https://github.com/onnx/tensorflow-onnx/issues/15)
+
+# Freeze batch norm nodes
+
+Fixed a bug that could not freeze variable of moving_variance of BatchNormalization with convert_variables_to_constants.
+
+```
+# fix batch norm nodes
+gd = sess.graph.as_graph_def()
+for node in gd.node:
+    if node.op == 'RefSwitch':
+        node.op = 'Switch'
+        for index in range(len(node.input)):
+            if 'moving_' in node.input[index]:
+                node.input[index] = node.input[index] + '/read'
+   elif node.op == 'AssignSub':
+        node.op = 'Sub'
+        if 'use_locking' in node.attr: del node.attr['use_locking']
+
+# Freeze the graph
+output_node_names=["upscale/mul","hourglass/hg_2/after/hmap/conv/BiasAdd","radius/out/fc/BiasAdd"]
+frozen_graph_def = tf.graph_util.convert_variables_to_constants(
+    sess,
+    gd,
+    output_node_names
+)
+```
+
+[Unable to import frozen graph with batchnorm](https://www.bountysource.com/issues/36614355-unable-to-import-frozen-graph-with-batchnorm)
