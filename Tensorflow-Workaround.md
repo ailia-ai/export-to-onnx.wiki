@@ -34,7 +34,7 @@ with graph1.as_default():
 
 [tf-onnx introducing many transpose operations #15](https://github.com/onnx/tensorflow-onnx/issues/15)
 
-# ValueError: graph_def is invalid at node u'BatchNorm/cond/AssignMovingAvg/Switch'
+# ValueError: graph_def is invalid at node u'BatchNorm/cond/AssignMovingAvg/Switch': Input 
 
 Fixed a bug that could not freeze variable of moving_variance of BatchNormalization with convert_variables_to_constants.
 
