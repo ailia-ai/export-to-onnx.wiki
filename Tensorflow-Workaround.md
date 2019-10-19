@@ -61,3 +61,9 @@ frozen_graph_def = tf.graph_util.convert_variables_to_constants(
 ```
 
 [Unable to import frozen graph with batchnorm](https://www.bountysource.com/issues/36614355-unable-to-import-frozen-graph-with-batchnorm)
+
+# Find output name
+
+```
+tensorboard --logdir=./
+```
