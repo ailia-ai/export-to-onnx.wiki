@@ -85,5 +85,5 @@ After
 
 ```
 self.isTraining = False
-self.dropout_keep_prob = 0
+self.dropout_keep_prob = 0.5
 ```
