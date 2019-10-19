@@ -64,7 +64,7 @@ frozen_graph_def = tf.graph_util.convert_variables_to_constants(
 
 # Failed to convert: inputs/outputs specified do not exist, make sure your passed
 
-Please find actual input/output name using tensorboard.
+Find actual input/output name using tensorboard.
 
 ```
 tensorboard --logdir=./
