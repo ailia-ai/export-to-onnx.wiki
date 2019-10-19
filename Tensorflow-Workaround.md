@@ -67,3 +67,19 @@ frozen_graph_def = tf.graph_util.convert_variables_to_constants(
 ```
 tensorboard --logdir=./
 ```
+
+# Remove training flag
+
+Before
+
+```
+self.isTraining = tf.placeholder(tf.bool,name="isTrainingflag")
+self.dropout_keep_prob = tf.placeholder(tf.float32, name="dropout_keep_prob")
+```
+
+After
+
+```
+self.isTraining = False
+self.dropout_keep_prob = False
+```
