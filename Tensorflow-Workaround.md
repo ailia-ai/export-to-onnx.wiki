@@ -70,7 +70,7 @@ Find actual input and output name using tensorboard.
 tensorboard --logdir=./
 ```
 
-# ONNX contain if operation
+# ONNX contains if operation
 
 Set false flag to the variable instead to placeholder.
 
