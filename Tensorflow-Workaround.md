@@ -1,6 +1,6 @@
 # Reduce Transpose
 
-You can reduce Transpose node using TransposeOptimizer caused by NCHW and NHWC mismatch.
+You can reduce Transpose node using TransposeOptimizer caused by mismatch about NCHW and NHWC.
 
 Before:
 
