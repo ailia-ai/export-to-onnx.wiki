@@ -64,15 +64,15 @@ frozen_graph_def = tf.graph_util.convert_variables_to_constants(
 
 # Failed to convert: inputs/outputs specified do not exist, make sure your passed
 
-Find actual input/output name using tensorboard.
+Find actual input and output name using tensorboard.
 
 ```
 tensorboard --logdir=./
 ```
 
-# ONNX includes IF operation
+# ONNX contain if operation
 
-Substitute False to training flag.
+Set false flag to the variable instead to placeholder.
 
 Before
 
@@ -85,5 +85,5 @@ After
 
 ```
 self.isTraining = False
-self.dropout_keep_prob = 0.5
+self.dropout_keep_prob = 1.0
 ```
