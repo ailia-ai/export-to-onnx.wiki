@@ -6,10 +6,6 @@
 
 [keras-onnx/applications/yolov3/](https://github.com/onnx/keras-onnx/tree/master/applications/yolov3)
 
-# Optimize for ailia SDK
+# Traing and Export Example
 
-WIP
-
-# Detect using ailia Detector API
-
-WIP
+[https://github.com/axinc-ai/yolov3-face](https://github.com/axinc-ai/yolov3-face)
